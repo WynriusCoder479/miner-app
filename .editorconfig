@@ -1,0 +1,42 @@
+# EditorConfig giúp duy trì style code nhất quán giữa các IDE
+# Đặt file này ở thư mục gốc của dự án (root)
+
+root = true
+
+# --- Cấu hình chung cho tất cả file ---
+[*]
+charset = utf-8
+end_of_line = lf
+insert_final_newline = true
+trim_trailing_whitespace = true
+indent_style = space
+indent_size = 2
+
+# --- Cấu hình cho JavaScript, TypeScript, React ---
+[*.{js,jsx,ts,tsx}]
+indent_size = 2
+quote_type = single
+max_line_length = 100
+insert_final_newline = true
+trim_trailing_whitespace = true
+
+# --- Cấu hình cho JSON, YAML, TOML ---
+[*.{json,yml,yaml,toml}]
+indent_style = space
+indent_size = 2
+insert_final_newline = true
+
+# --- Cấu hình cho Markdown, MDX ---
+[*.{md,mdx}]
+trim_trailing_whitespace = false
+insert_final_newline = true
+
+# --- Cấu hình cho CSS, SCSS, LESS, Tailwind ---
+[*.{css,scss,less}]
+indent_size = 2
+insert_final_newline = true
+
+# --- Cấu hình đặc biệt cho .env ---
+[.env*]
+insert_final_newline = false
+trim_trailing_whitespace = false
